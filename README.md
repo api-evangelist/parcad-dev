@@ -64,5 +64,112 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ParCAD is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://parcad.dev/
+ParCAD is a free, open source CAD tool and MCP server that lets AI assistants such as ChatGPT, Claude and Cursor design physical parts from plain-language requests. The assistant writes a JavaScript part script, ParCAD builds it on an exact CAD kernel, measures the finished solid, flags what will not 3D print (thin walls, unsupported overhangs, loose pieces, moving-part clearances) and exports STEP, 3MF or STL. It is reachable as a remote MCP server at mcp.parcad.dev, as a browser app and as a desktop download.
+
+**Areas:** Company · CAD · 3D Printing · MCP · Model Context Protocol · AI Agents · Open Source · Design
+
+## ParCAD on APIs.io
+
+Everything profiled for ParCAD is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/parcad-dev/](https://apis.io/providers/parcad-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [ParCAD Hosted MCP Server](https://apis.io/apis/parcad-dev/parcad-hosted-mcp-server/) — Remote Model Context Protocol server (streamable HTTP) that lets AI agents such as Claude, ChatGPT, Cursor and Codex write ParCAD JavaScript part scripts,…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [ParCAD Authentication](https://apis.io/security/parcad-dev/parcad-dev-authentication/)
+- [ParCAD Domain Security](https://apis.io/security/parcad-dev/parcad-dev-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [ParCAD Scopes](https://apis.io/scopes/parcad-dev/parcad-dev-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [ParCAD Plans Pricing](https://apis.io/plans/parcad-dev/parcad-dev-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [ParCAD Rate Limits](https://apis.io/rate-limits/parcad-dev/parcad-dev-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://parcad.dev/)
+- [Documentation](https://parcad.dev/docs/dsl.md)
+- [Sign up](https://parcad.dev/app/)
+- [Support](https://github.com/ierehon1905/parcad/issues)
+- [Changelog](https://github.com/ierehon1905/parcad/releases)
+- [Terms of service](https://mcp.parcad.dev/terms)
+- [Privacy policy](https://mcp.parcad.dev/privacy)
+- [GitHub](https://github.com/ierehon1905)
+
+## API Evangelist rating
+
+**Kin Score 37.6** — thin · rubric 0.27.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 65.0 |
+| Contract quality | 0.0 |
+| Contract governance | 16.4 |
+| Operational transparency | 57.4 |
+| Developer ergonomics | 40.5 |
+| Access clarity | 53.2 |
+
+**Agent readiness 27.2** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 34.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/parcad-dev/](https://apis.io/providers/parcad-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for ParCAD: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/parcad-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
